@@ -6,9 +6,9 @@ Link - https://investiq-ejon.vercel.app/
 
 ## What it does
 - **AI Tutor** — Ask anything about investing, get plain simple answers with Indian examples
-- **Risk Quiz** — 7 questions that build your personalized investor profile *(coming soon)*
-- **SIP Simulator** — See how your money grows with compounding charts *(coming soon)*
-- **Glossary** — 50+ investing terms in plain English *(coming soon)*
+- **Risk Quiz** — 7 questions that build your personalized investor profile
+- **SIP Simulator** — See how your money grows with compounding charts
+- **Glossary** — 50+ investing terms in plain English
 
 ---
 
