@@ -1,6 +1,7 @@
 # InvestIQ 🌱
 ### Your AI-powered investment guide for first-time Indian investors
-
+---
+Link - https://investiq-ejon.vercel.app/
 ---
 
 ## What it does
@@ -108,4 +109,4 @@ vercel
 
 ---
 
-Built as a portfolio project. Not financial advice.
+Built as a portfolio project. Not financial advice. More tweaks incoming soon!
