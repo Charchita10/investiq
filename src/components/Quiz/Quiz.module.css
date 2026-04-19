@@ -1,0 +1,234 @@
+.container { display: flex; flex-direction: column; height: 100%; }
+
+.header {
+  padding: 1.5rem 1.5rem 1rem;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.title {
+  font-family: 'Sora', sans-serif;
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #111;
+  margin: 0 0 4px;
+}
+
+.subtitle { font-size: 0.8125rem; color: #888; margin: 0; }
+
+.quizBody {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  max-width: 560px;
+}
+
+.progressRow {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.8125rem;
+  color: #888;
+}
+
+.progressPct { font-weight: 500; color: #1D9E75; }
+
+.progressBar {
+  height: 6px;
+  background: #f0f0f0;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.progressFill {
+  height: 100%;
+  background: #1D9E75;
+  border-radius: 8px;
+  transition: width 0.4s ease;
+}
+
+.questionCard {
+  background: #fafafa;
+  border: 1px solid #f0f0f0;
+  border-radius: 14px;
+  padding: 1.25rem;
+}
+
+.question {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #111;
+  margin: 0 0 1rem;
+  line-height: 1.5;
+}
+
+.options { display: flex; flex-direction: column; gap: 8px; }
+
+.option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  border: 1px solid #e5e5e5;
+  border-radius: 10px;
+  background: white;
+  font-size: 0.875rem;
+  color: #333;
+  cursor: pointer;
+  font-family: 'DM Sans', sans-serif;
+  text-align: left;
+  transition: all 0.15s;
+}
+
+.option:hover { border-color: #1D9E75; color: #111; }
+
+.optionSelected {
+  border-color: #1D9E75;
+  background: #f0fbf6;
+  color: #0F6E56;
+  font-weight: 500;
+}
+
+.optionDot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  border: 2px solid #ddd;
+  flex-shrink: 0;
+  transition: all 0.15s;
+}
+
+.optionSelected .optionDot {
+  background: #1D9E75;
+  border-color: #1D9E75;
+}
+
+.nextBtn {
+  background: #1D9E75;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  padding: 12px 24px;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  cursor: pointer;
+  font-family: 'DM Sans', sans-serif;
+  align-self: flex-start;
+  transition: background 0.15s, transform 0.1s;
+}
+
+.nextBtn:hover:not(:disabled) { background: #178a64; }
+.nextBtn:active:not(:disabled) { transform: scale(0.97); }
+.nextBtn:disabled { background: #a8d5c2; cursor: not-allowed; }
+
+/* Result */
+.resultBody {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  max-width: 560px;
+  overflow-y: auto;
+}
+
+.profileCard {
+  border: 1.5px solid;
+  border-radius: 16px;
+  padding: 1.5rem;
+  text-align: center;
+}
+
+.profileEmoji { font-size: 2.5rem; margin-bottom: 8px; }
+
+.profileLabel {
+  font-family: 'Sora', sans-serif;
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.profileDesc {
+  font-size: 0.875rem;
+  color: #444;
+  line-height: 1.6;
+  margin: 0 0 1rem;
+}
+
+.allocation {
+  border-top: 1px solid;
+  padding-top: 12px;
+}
+
+.allocLabel {
+  display: block;
+  font-size: 0.6875rem;
+  color: #888;
+  margin-bottom: 4px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.allocValue { font-size: 0.875rem; font-weight: 500; }
+
+.tips {
+  background: #fafafa;
+  border-radius: 14px;
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.tipsTitle {
+  font-weight: 600;
+  font-size: 0.9375rem;
+  color: #111;
+  margin: 0 0 4px;
+}
+
+.tip {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  font-size: 0.875rem;
+  color: #444;
+  line-height: 1.5;
+}
+
+.tipNum {
+  width: 22px;
+  height: 22px;
+  background: #1D9E75;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.6875rem;
+  font-weight: 600;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.disclaimer {
+  font-size: 0.75rem;
+  color: #aaa;
+  line-height: 1.5;
+  background: #fafafa;
+  border-radius: 10px;
+  padding: 10px 14px;
+}
+
+.restartBtn {
+  background: none;
+  border: 1px solid #e5e5e5;
+  border-radius: 10px;
+  padding: 10px 20px;
+  font-size: 0.875rem;
+  color: #666;
+  cursor: pointer;
+  font-family: 'DM Sans', sans-serif;
+  align-self: flex-start;
+  transition: border-color 0.15s, color 0.15s;
+}
+
+.restartBtn:hover { border-color: #ccc; color: #333; }
